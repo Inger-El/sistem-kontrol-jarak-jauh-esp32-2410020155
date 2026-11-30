@@ -1,0 +1,16 @@
+# Library yang Dibutuhkan - Level 2 (Menengah)
+# Install via Arduino Library Manager atau tambahkan di wokwi.toml
+
+PubSubClient
+DHT sensor library
+Adafruit Unified Sensor
+
+# Versi yang direkomendasikan:
+# PubSubClient           >= 2.8.0  (by Nick O'Leary)
+# DHT sensor library     >= 1.4.4  (by Adafruit)
+# Adafruit Unified Sensor >= 1.1.9 (by Adafruit)
+
+# Catatan Level 2:
+# - Library ESP32 LEDC (PWM) sudah built-in di ESP32 Arduino Core,
+#   tidak perlu install tambahan. Gunakan ledcSetup(), ledcAttachPin(), ledcWrite().
+# - Fungsi analogWrite() pada ESP32 (berbeda dengan Arduino AVR) menggunakan LEDC secara internal.

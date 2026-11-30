@@ -1,0 +1,17 @@
+# Library yang Dibutuhkan - Level 1 (Dasar)
+# Install via Arduino Library Manager atau tambahkan di wokwi.toml
+
+PubSubClient
+DHT sensor library
+Adafruit Unified Sensor
+
+# Versi yang direkomendasikan:
+# PubSubClient           >= 2.8.0  (by Nick O'Leary)
+# DHT sensor library     >= 1.4.4  (by Adafruit)
+# Adafruit Unified Sensor >= 1.1.9 (by Adafruit)
+
+# Untuk Wokwi, tambahkan di file wokwi.toml:
+# [libraries]
+# "DHT sensor library" = "1.4.4"
+# "Adafruit Unified Sensor" = "1.1.9"
+# "PubSubClient" = "2.8.0"

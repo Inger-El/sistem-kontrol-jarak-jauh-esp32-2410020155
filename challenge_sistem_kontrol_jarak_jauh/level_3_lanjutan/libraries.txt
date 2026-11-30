@@ -1,0 +1,26 @@
+# Library yang Dibutuhkan - Level 3 (Lanjutan)
+# Install via Arduino Library Manager atau tambahkan di wokwi.toml
+
+PubSubClient
+DHT sensor library
+Adafruit Unified Sensor
+ESP32Servo
+
+# Versi yang direkomendasikan:
+# PubSubClient           >= 2.8.0  (by Nick O'Leary)
+# DHT sensor library     >= 1.4.4  (by Adafruit)
+# Adafruit Unified Sensor >= 1.1.9 (by Adafruit)
+# ESP32Servo             >= 0.13.0 (by Kevin Harrington / madhephaestus)
+
+# Catatan Library ESP32Servo:
+# - Library ini diperlukan karena Servo.h standar Arduino TIDAK kompatibel dengan ESP32.
+# - ESP32Servo menggunakan LEDC hardware timer ESP32 secara internal.
+# - Pastikan ESP32PWM::allocateTimer() dipanggil sebelum myServo.attach() di setup().
+# - Gunakan myServo.attach(pin, minPulseWidth, maxPulseWidth) untuk presisi lebih baik.
+
+# Untuk Wokwi, tambahkan di file wokwi.toml:
+# [libraries]
+# "DHT sensor library" = "1.4.4"
+# "Adafruit Unified Sensor" = "1.1.9"
+# "PubSubClient" = "2.8.0"
+# "ESP32Servo" = "*"
